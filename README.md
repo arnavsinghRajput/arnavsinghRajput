@@ -1,7 +1,11 @@
 <!-- GitHub Profile README | github.com/arnavsinghRajput -->
 <div align="center">
 
-<img width="100%" alt="Arnav Deep | Staff Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B5D,100:0891B2&height=220&section=header&text=Arnav%20Deep&fontSize=58&fontColor=FFFFFF&fontAlignY=39&desc=Staff%20Engineer%20%7C%20DevOps%20%26%20Platform%20Engineering&descSize=17&descAlignY=63&animation=fadeIn" />
+<img src="https://avatars.githubusercontent.com/u/73274154?s=200&amp;v=4" width="150" height="150" alt="Arnav Deep's GitHub profile photo" />
+
+<h1>Arnav Deep</h1>
+
+<h3>DevOps · Platform Engineering · MLOps · AI Infrastructure</h3>
 
 <a href="https://github.com/arnavsinghRajput"><img alt="Engineering focus: Cloud-native platforms, GitOps, MLOps and AI infrastructure" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=0891B2&center=true&vCenter=true&width=620&height=48&lines=Cloud-Native+Platform+Engineering;Kubernetes+%7C+GitOps+%7C+DevSecOps;MLOps+%26+AI+Infrastructure;Building+Resilient+Distributed+Systems" /></a>
 
@@ -15,7 +19,7 @@
 
 ## About me
 
-I'm a **Staff Engineer** with **8+ years of experience** across DevOps, cloud infrastructure, platform engineering and MLOps. I specialize in building and operating enterprise Kubernetes platforms, automating infrastructure and software delivery, and improving the reliability, security and efficiency of distributed systems.
+I'm an engineering professional with **8+ years of experience** across DevOps, cloud infrastructure, platform engineering and MLOps. I specialize in building and operating enterprise Kubernetes platforms, automating infrastructure and software delivery, and improving the reliability, security and efficiency of distributed systems.
 
 My next engineering frontier is **AI Infrastructure and AI Platform Engineering**: bringing the same principles of automation, reliability and operational excellence to machine learning and generative AI workloads.
 
@@ -151,7 +155,5 @@ These are public learning resources and forked repositories available on my GitH
 **Platform Engineering · Cloud Architecture · MLOps · AI Infrastructure**
 
 <a href="https://www.linkedin.com/in/arnav-deep-4a4219116/">Connect on LinkedIn</a> &nbsp; • &nbsp; <a href="https://github.com/arnavsinghRajput?tab=repositories">Explore my GitHub</a>
-
-<img width="100%" alt="Decorative footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B5D,100:0891B2&height=105&section=footer" />
 
 </div>
